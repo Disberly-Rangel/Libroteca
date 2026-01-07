@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Paleta de colores */
+:root {
+    --gris-muy-claro: #F7F7F7;
+    --gris-claro: #EEE;
+    --gris-medio: #DDD;
+    --azul-oscuro: #085394;
+    --celeste-claro: #9FC5F8;
+    --blanco: #FFFFFF; 
+    --negro: #000000;
+}
+
+body {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif; /* tipografía */
+}
+
+/* BARRA PRINCIPAL (header) */
+
+/* Contenedor de la cabecera */
+.barra-principal {
+    background-color: var(--gris-muy-claro); /* color de fondo */
+    padding: 10px 40px; /* espacio interno */
+    border-bottom: 2px solid var(--gris-medio); /* Línea gris */
+    /* Flexbox */
+    display: flex;
+    justify-content: space-between; /* Logo a la izquierda, botones a la derecha */
+    align-items: center; /* Centra verticalmente */
+}
+
+.logo-contenedor {
+    /* Flexbox */
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+
+    gap: 10px; /* Espacio entre logo y texto */
+}
+
+.logo-contenedor h1 {
+    font-size: 25px; /* Tamaño del título */
+    font-weight: bold; /* Texto en negrita */
+    color: var(--negro); /* Color negro */
+}
+
+.logo-contenedor img {
+    height: 35px; /* Tamaño del logo */
+}
+.botones-barra-principal {
+    padding: 10px 20px; /* Espaciado interno */
+    gap: 10px; /* Espacio entre botones */
+    cursor: pointer; /*cambia el cursor (manito) */ 
+    /* Flexbox */
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+}
+
+.btn-iniciar-sesion {
+    background-color: var(--azul-oscuro); /* Color de fondo */
+    color: var(--blanco); /* Color del texto*/
+    border: none; /* sin borde */
+    padding: 10px 10px; /* espacio interno */
+    cursor: pointer; /*cambia el cursor (manito) */
+    font-size: 13px; /* tamaño de letra */
+}
+
+.btn-registro {
+    background-color: var(--celeste-claro); /* Color de fondo */
+    color: var(--negro); /* Color del texto*/
+    border: none; /* sin borde */
+    padding: 10px 12px; /* espacio interno */
+    cursor: pointer; /*cambia el cursor (manito) */
+    font-size: 13px; /* tamaño de letra */
+}
+
+.menu-principal {
+    background-color: var(--blanco); /* Color de fondo */
+    padding: 10px 0; /* Espaciado vertical */
+    width: 100%; /* Ocupar ancho completo */
+}
+
+.menu-contenedor {
+    /* Flexbox */
+    display: flex;
+    justify-content: center; /* Centra todo */
+
+    gap: 180px; /* Espacio entre cada item */
+    max-width: 1200px; /* Ancho máximo */
+    margin: 0 auto; /* Centra el contenedor */
+    padding: 20px 0; /* Espacio interno */
+}
+
+.menu-contenedor h3 {
+    font-size: 14px; /* Tamaño del texto del menú */
+}
+
+.menu-item {
+    gap: 10px; /* Espacio entre icono y texto */
+    /* Flexbox */
+    display: flex; 
+    align-items: center; /* Centra verticalmente icono + texto */
+}
+
+.menu-icono {
+    width: 24px; /* Tamaño de los iconos */
+}
+
+.generos-link {
+    width: 100%; /* Ocupar ancho total */
+    background-color: var(--celeste-claro); /* Color de fondo */
+    padding: 16px 0px; /* Espaciado vertical */
+    gap: 170px; /* Separación entre géneros */
+    /* Flexbox */
+    display: flex;
+    justify-content: center; /* Centrado */
+}
+
+.genero-item {
+    color: var(--negro); /* Color del texto */
+    text-decoration: none; /* Sin subrayado */
+    font-size: 18px; /* Tamaño de leytras */ 
+}
+
+.titulo-generos {
+    background-color: var(--gris-medio); /* Color de fondo */ 
+    padding: 25px 0px; /* Espaciado vertical */
+    /* Flexbox */
+    display: flex;
+    justify-content: center; /* Centra el título */
+}
+
+.contenedor-libros {
+    max-width: 890px; /* Ancho máximo */
+    margin: 30px auto; /* Centrado + margen arriba */
+    /* Flexbox */
+    display: flex;
+    justify-content: space-between; /* Separación equitativa */
+} 
+
+.libro {
+    background-color: var(--gris-claro); /* Color de fondo */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 15px; /* Espacio interno */
+    width: 30%; /* Cada libro ocupa 1/3 */
+    text-align: center; /* Centra texto */
+    gap: 10px; /* Espacio entre elementos dentro del libro */
+    /* Flexbox */
+    display: flex;
+    flex-direction: column; /* Elementos uno bajo otro */
+}
+
+.portada-libro {
+    width: 100%; /* Imagen ocupa todo el ancho */
+   
+    object-fit: cover; /* Ajusta sin deformar */
+}
+
+.libro p {
+    font-size: 14px; /* Tamaño del nombre del libro */
+}
+
+.libro h4 {
+    font-size: 15px; /* Tamaño del autor */
+}
+
+.btn-rentar {
+    background-color: var(--celeste-claro); /* Color de fondo */ 
+    color: var(--negro); /* Color de texto */ 
+    border: none; /* sin borde */
+    padding: 10px 12px; /* espacio interno */
+    cursor: pointer; /*cambia el cursor (manito) */
+    font-size: 13px; /* tamaño de letra */
+    width: 80px; /* Ancho fijo */
+    margin: 0 auto; /* Centrado */
+} 
+
+.footer {
+    background-color: var(--azul-oscuro); /* Fondo del footer */
+    color: var(--blanco); /* Color de texto */
+    padding: 20px; /* Espaciado */
+    font-size: 14px;  /* Tamaño texto */
+    /* Flexbox */
+    display: flex;
+    justify-content: center; /* Centrar contenido */
+}

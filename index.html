@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Autora del documento -->
+    <meta name="author" content="disberlyrangel@gmail.com">
+    <!-- Título -->
+    <title>Libroteca</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="./static/css/style.css">
+    <!-- Fuente utilizada -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Encabezado del sitio (HEADER) -->
+    <header>
+        <!-- Barra de navegación principal -->
+        <div class="barra-principal">
+            <!-- Contenedor del logo -->
+            <div class="logo-contenedor">
+                <h1>Libroteca</h1>
+                <img src="./static/images/logo.png" alt="Logo Libroteca" class="logo-img">
+            </div>
+            <!-- Contenedor de botones -->
+            <div class="botones-barra-principal">
+                <!-- Boton Inicio de sesión -->
+                <button type="button" class="btn-iniciar-sesion">Inicio de sesión</button>
+                <!-- Boton Registro -->
+                <button type="button" class="btn-registro">Registro</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menú principal  -->
+    <nav class="menu-principal">
+        <div class="menu-contenedor">
+            <!-- Items del menú -->
+            <div class="menu-item">
+                <img src="./static/images/libro.png" alt="Elige tu libro" class="menu-icono">
+                <h3>Elige tu libro</h3>
+            </div>
+
+            <div class="menu-item">
+                <img src="./static/images/check.png" alt="Revisa disponibilidad" class="menu-icono">
+                <h3>Revisa disponibilidad</h3>
+
+            </div>
+
+            <div class="menu-item">
+                <img src="./static/images/separalo.png" alt="Sepáralo" class="menu-icono">
+                <h3>Sepáralo</h3>
+            </div>
+
+            <div class="menu-item">
+                <img src="./static/images/shipping.png" alt="Envío a domicilio" class="menu-icono">
+                <h3>Envío a domicilio</h3>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenedor del main -->
+    <main class="contenedor-main">
+        <!-- Barra de categorias con link (distintos géneros de libro) -->
+        <div class="generos-link">
+            <a href="#" class="genero-item">Ficción</a>
+            <a href="#" class="genero-item">Históricos</a>
+            <a href="#" class="genero-item">Tecnología</a>
+            <a href="#" class="genero-item">Autoayuda</a>
+            <a href="#" class="genero-item">Poesía</a>
+        </div>
+
+        <!-- Título (cambia según el género seleccionado) -->
+        <div class="titulo-generos">
+            <h2>Todos los libros</h2>
+        </div>
+        <!-- Libro 1 -->
+        <div class="contenedor-libros">
+            <div class="libro">
+                <!-- Imagen (portada de libro) -->
+                <img src="./static/images/cien.jpg" alt="Cien años de soledad" class="portada-libro">
+                <!-- Título y autor -->
+                <p>Cien años de soledad</p>
+                <h4>Gabriel García Márquez</h4>
+                <!-- Botón rentar -->
+                <button type="button" class="btn-rentar">Rentar</button>
+            </div>
+
+            <!-- Libro 2 -->
+            <div class="libro">
+                <!-- Imagen (portada de libro) -->
+                <img src="./static/images/rayuela.jpg" alt="Rayuela" class="portada-libro">
+                <!-- Título y autor -->
+                <p>Rayuela</p>
+                <h4>Julio Cortázar</h4>
+                <!-- Botón rentar -->
+                <button type="button" class="btn-rentar">Rentar</button>
+            </div>
+
+            <!-- Libro 3 -->
+            <div class="libro">
+                <!-- Imagen (portada de libro) -->
+                <img src="./static/images/travesuras.jpg" alt="Travesuras de la niña mala" class="portada-libro">
+                <!-- Título y autor -->
+                <p>Travesuras de la niña mala</p>
+                <h4>Mario Vargas Llosa</h4>
+                <!-- Botón rentar -->
+                <button type="button" class="btn-rentar">Rentar</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer del sitio -->
+    <footer class="footer">
+        <p>Todos los derechos reservados. Libroteca</p>
+    </footer>
+
+    <!-- Archivo js -->
+    <script src="./static/js/script.js"></script>
+</body>
+
+</html>
